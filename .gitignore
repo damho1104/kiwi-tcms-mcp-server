@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+coverage/
+.vscode/
+.idea/
+.venv
+kiwi-python-api-reference
+.contexty/
+__pycache__/
+*.pyc
+*.swp
+*.swo
+*~
