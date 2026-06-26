@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  kiwi-tcms-mcp:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - KIWI_TCMS_URL=${KIWI_TCMS_URL}
+      - KIWI_TCMS_USERNAME=${KIWI_TCMS_USERNAME}
+      - KIWI_TCMS_PASSWORD=${KIWI_TCMS_PASSWORD}
+    restart: unless-stopped
